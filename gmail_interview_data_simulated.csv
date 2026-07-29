@@ -1,0 +1,36 @@
+id,segment,age,daily_usage,frustration_1,frustration_2,favorite_feature,missing_feature,satisfaction_1to10
+P01,Student,23,30-60 min/day,Assignment/class emails buried in promotions,Inbox overwhelm / too many unread,Integration with Calendar/Drive,Deadline extraction to Calendar/Tasks,8
+P02,Student,22,30-60 min/day,Inbox overwhelm / too many unread,Assignment/class emails buried in promotions,Search (when it works),Auto-grouping of class/assignment emails,6
+P03,Student,22,<30 min/day,Inbox overwhelm / too many unread,Assignment/class emails buried in promotions,Mobile app,Snooze bundles,6
+P04,Student,24,1-2 hrs/day,Inbox overwhelm / too many unread,Can't find attachments later,Free storage,Snooze bundles,6
+P05,Student,24,30-60 min/day,Too many notifications from Classroom/LMS,Inbox overwhelm / too many unread,Spam filtering,Snooze bundles,5
+P06,Student,24,<30 min/day,Can't find attachments later,Inbox overwhelm / too many unread,Schedule Send,AI summaries of long threads,5
+P07,Student,22,30-60 min/day,Search doesn't find old emails,Assignment/class emails buried in promotions,Tabbed inbox,Better attachment organization,7
+P08,Student,23,<30 min/day,Assignment/class emails buried in promotions,Inbox overwhelm / too many unread,Labels & filters,Auto-grouping of class/assignment emails,8
+P09,Student,20,30-60 min/day,Assignment/class emails buried in promotions,Search doesn't find old emails,Smart Compose/Reply,Deadline extraction to Calendar/Tasks,6
+P10,Student,23,2+ hrs/day,Too many notifications from Classroom/LMS,Can't find attachments later,Spam filtering,AI summaries of long threads,7
+P11,Student,19,30-60 min/day,Inbox overwhelm / too many unread,Too many notifications from Classroom/LMS,Labels & filters,AI summaries of long threads,6
+P12,Student,19,1-2 hrs/day,Can't find attachments later,Assignment/class emails buried in promotions,Smart Compose/Reply,Snooze bundles,6
+P13,Professional,32,1-2 hrs/day,Important mail lost among newsletters,Search misses emails,Undo Send,Email analytics,5
+P14,Professional,43,1-2 hrs/day,Important mail lost among newsletters,Managing multiple accounts is clunky,Tabbed inbox,Email analytics,9
+P15,Professional,33,2+ hrs/day,Spam filter catches legit mail,Search misses emails,Free storage,Shared inbox features,7
+P16,Professional,30,1-2 hrs/day,Inbox overload / can't reach inbox zero,Managing multiple accounts is clunky,Undo Send,Shared inbox features,4
+P17,Professional,42,1-2 hrs/day,Spam filter catches legit mail,Managing multiple accounts is clunky,Mobile app,AI triage/prioritization,8
+P18,Professional,36,30-60 min/day,Inbox overload / can't reach inbox zero,Search misses emails,Undo Send,Follow-up reminders,7
+P19,Professional,42,2+ hrs/day,Search misses emails,Important mail lost among newsletters,Labels & filters,Shared inbox features,7
+P20,Professional,31,1-2 hrs/day,Important mail lost among newsletters,Search misses emails,Mobile app,AI triage/prioritization,7
+P21,Professional,29,2+ hrs/day,Spam filter catches legit mail,Inbox overload / can't reach inbox zero,Labels & filters,Follow-up reminders,4
+P22,Professional,28,2+ hrs/day,Managing multiple accounts is clunky,Inbox overload / can't reach inbox zero,Spam filtering,Shared inbox features,8
+P23,Freelancer/Small biz,45,30-60 min/day,Spam filter flags legit client mail,Hard to track invoices/attachments,Mobile app,Better filter automation,7
+P24,Freelancer/Small biz,37,1-2 hrs/day,Spam filter flags legit client mail,Labels are manual and tedious,Smart Compose/Reply,Read receipts,9
+P25,Freelancer/Small biz,35,30-60 min/day,Hard to track invoices/attachments,Client emails mixed with everything else,Smart Compose/Reply,Client grouping/CRM-lite,7
+P26,Freelancer/Small biz,28,30-60 min/day,Spam filter flags legit client mail,Labels are manual and tedious,Search (when it works),Follow-up reminders,5
+P27,Freelancer/Small biz,30,1-2 hrs/day,Client emails mixed with everything else,No built-in follow-up reminders,Labels & filters,Read receipts,6
+P28,Freelancer/Small biz,35,2+ hrs/day,Spam filter flags legit client mail,Hard to track invoices/attachments,Undo Send,Follow-up reminders,5
+P29,Freelancer/Small biz,41,1-2 hrs/day,Hard to track invoices/attachments,No built-in follow-up reminders,Search (when it works),Client grouping/CRM-lite,4
+P30,Casual/Personal,45,<30 min/day,Confusing tabs,Promotions clutter,Mobile app,Auto-delete old promos,5
+P31,Casual/Personal,59,<30 min/day,Storage full warnings,Confusing tabs,Spam filtering,Auto-delete old promos,8
+P32,Casual/Personal,33,<30 min/day,Hard to unsubscribe,Promotions clutter,Mobile app,One-click mass unsubscribe,9
+P33,Casual/Personal,56,<30 min/day,Storage full warnings,Hard to unsubscribe,Integration with Calendar/Drive,Auto-delete old promos,9
+P34,Casual/Personal,30,30-60 min/day,Storage full warnings,Spam getting through,Labels & filters,Auto-delete old promos,6
+P35,Casual/Personal,39,<30 min/day,Hard to unsubscribe,Spam getting through,Integration with Calendar/Drive,One-click mass unsubscribe,7
